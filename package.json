@@ -1,0 +1,29 @@
+{
+  "name": "clipqueue",
+  "version": "1.0.0",
+  "description": "FIFO clipboard queue for multi-screen workflows",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "NODE_ENV=development electron .",
+    "build": "electron-builder --mac",
+    "pack": "electron-builder --dir"
+  },
+  "author": "You",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "dependencies": {
+    "electron-store": "^8.2.0"
+  },
+  "build": {
+    "appId": "com.clipqueue.app",
+    "productName": "ClipQueue",
+    "mac": {
+      "category": "public.app-category.productivity",
+      "icon": "assets/icon.png"
+    }
+  }
+}
